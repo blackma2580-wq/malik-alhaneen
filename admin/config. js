@@ -1,4 +1,4 @@
 window.MALIK_CONFIG = {
   supabaseUrl: "https://alsijunrgphgjbyyczqd.supabase.co",
-  supabaseAnonKey: "ضع_المفتاح_هنا"
+  supabaseAnonKey: "ضع_المفتاح_العام_هنا"
 };
